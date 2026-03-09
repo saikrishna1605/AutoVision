@@ -1,0 +1,52 @@
+# utils/label_map.py
+
+CLASS_LABELS = {
+    0: ("Speed limit (20 km/h)", "Speed limit 20 kilometers per hour detected. Please slow down."),
+    1: ("Speed limit (30 km/h)", "Speed limit 30 kilometers per hour detected. Drive carefully."),
+    2: ("Speed limit (50 km/h)", "Speed limit 50 kilometers per hour detected."),
+    3: ("Speed limit (60 km/h)", "Speed limit 60 kilometers per hour detected."),
+    4: ("Speed limit (70 km/h)", "Speed limit 70 kilometers per hour detected."),
+    5: ("Speed limit (80 km/h)", "Speed limit 80 kilometers per hour detected."),
+    6: ("End of speed limit (80 km/h)", "End of speed limit 80 kilometers per hour."),
+    7: ("Speed limit (100 km/h)", "Speed limit 100 kilometers per hour detected."),
+    8: ("Speed limit (120 km/h)", "Speed limit 120 kilometers per hour detected."),
+    9: ("No passing", "No passing zone detected. Do not overtake."),
+    10: ("No passing for heavy vehicles", "No passing for heavy vehicles detected."),
+    11: ("Right-of-way", "Right of way at the next intersection."),
+    12: ("Priority road", "You are on a priority road."),
+    13: ("Yield", "Yield sign detected. Please give way."),
+    14: ("Stop", "Stop sign detected. Please stop the vehicle."),
+    15: ("No vehicles", "No vehicles allowed in this area."),
+    16: ("Heavy vehicles prohibited", "Vehicles over 3.5 tons are not allowed."),
+    17: ("No entry", "No entry detected. Do not enter."),
+    18: ("General caution", "General caution detected. Stay alert."),
+    19: ("Dangerous curve left", "Dangerous curve to the left ahead."),
+    20: ("Dangerous curve right", "Dangerous curve to the right ahead."),
+    21: ("Double curve", "Double curve ahead. Drive carefully."),
+    22: ("Bumpy road", "Bumpy road ahead. Reduce speed."),
+    23: ("Slippery road", "Slippery road detected. Please slow down."),
+    24: ("Road narrows right", "Road narrows on the right. Be careful."),
+    25: ("Road work", "Road work ahead. Slow down."),
+    26: ("Traffic signals", "Traffic signals ahead. Be prepared to stop."),
+    27: ("Pedestrians", "Pedestrian crossing ahead."),
+    28: ("Children crossing", "Children crossing ahead. Slow down."),
+    29: ("Bicycles crossing", "Bicycles crossing ahead."),
+    30: ("Ice or snow", "Beware of ice or snow on the road."),
+    31: ("Wild animals", "Wild animals crossing ahead.Please slow down"),
+    32: ("End of restrictions", "End of speed and passing limits."),
+    33: ("Turn right ahead", "Turn right ahead."),
+    34: ("Turn left ahead", "Turn left ahead."),
+    35: ("Ahead only", "Proceed straight ahead."),
+    36: ("Straight or right", "Go straight or turn right."),
+    37: ("Straight or left", "Go straight or turn left."),
+    38: ("Keep right", "Keep right."),
+    39: ("Keep left", "Keep left."),
+    40: ("Roundabout", "Roundabout ahead."),
+    41: ("End of no passing", "End of no passing zone."),
+    42: ("End of no passing for heavy vehicles", "End of no passing for heavy vehicles.")
+}
+
+DEFAULT_MESSAGE = (
+    "Unknown traffic sign",
+    "Traffic sign not clearly detected. Please drive carefully."
+)

@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e5e7eb;
+}
+
+/* App wrapper */
+.app {
+    width: 95%;
+    max-width: 1100px;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.header p {
+    margin-top: 8px;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* Main content */
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Camera card */
+.camera-card {
+    background: #020617;
+    border-radius: 18px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Camera header */
+.camera-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #94a3b8;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #22c55e;
+}
+
+/* Video */
+video {
+    width: 100%;
+    border-radius: 14px;
+    border: 2px solid #1e3a8a;
+    background: #000;
+}
+
+/* Status */
+.status-box {
+    margin-top: 12px;
+    padding: 10px;
+    background: rgba(30, 58, 138, 0.15);
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 500;
+    color: #bfdbfe;
+}
+
+/* Info card */
+.info-card {
+    background: linear-gradient(160deg, #020617, #020617);
+    border-radius: 18px;
+    padding: 22px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.info-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #93c5fd;
+}
+
+.info-card ul {
+    list-style: none;
+}
+
+.info-card li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #e5e7eb;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #94a3b8;
+    background: rgba(2, 6, 23, 0.9);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}

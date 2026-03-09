@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Traffic Sign Recognition System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <header class="header">
+        <h1>🚦 Traffic Sign Recognition</h1>
+        <p>Real-time traffic sign recognition with voice assistance</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+
+        <!-- Camera Section -->
+        <div class="camera-card">
+            <div class="camera-header">
+                <span class="dot"></span>
+                <span>Live Camera Feed</span>
+            </div>
+
+            <video id="video" autoplay></video>
+            <canvas id="canvas" style="display:none;"></canvas>
+
+            <div class="status-box">
+                <span id="status">Initializing camera...</span>
+            </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="info-card">
+            <h3>System Overview</h3>
+            <ul>
+                <li>📷 Real-time camera input</li>
+                <li>🧠 Deep Learning-based recognition</li>
+                <li>📝 Text + 🔊 Audio output</li>
+                <li>⚠️ Safe handling of unknown signs</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Final Year Project • Computer Vision & Deep Learning</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
